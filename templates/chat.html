@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Chat</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <h2>Connecté en tant que {{ username }}</h2>
+
+        <div id="messages"></div>
+
+        <div class="input-box">
+            <input type="text" id="messageInput" placeholder="Message...">
+            <button onclick="sendMessage()">Envoyer</button>
+        </div>
+    </div>
+
+    <script>
+        const USERNAME = "{{ username }}";
+    </script>
+    <script src="/static/js/chat.js"></script>
+</body>
+</html>
